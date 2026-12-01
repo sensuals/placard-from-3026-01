@@ -9,8 +9,8 @@ the sentence is a literal and every run writes the same bytes.
 import os
 
 LINE = (
-    "This wireless internet router, a small box with blinking green "
-    "lights, supplied the household's connection to distant computers "
+    "This wireless internet router, a small box with green lights "
+    "blinking in a row, connected the household to distant computers "
     "and was repaired, whatever the fault, by unplugging it, waiting "
     "ten seconds, and plugging it in again."
 )
