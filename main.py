@@ -1,18 +1,17 @@
 #!/usr/bin/env python3
 """Write the Placard from 3026 entry sentence to entry.txt.
 
-The entry is one museum wall-card sentence about a 2026 wireless
-internet router. Standard library only, no network, deterministic:
-the sentence is a literal and every run writes the same bytes.
+The entry is one museum wall-card sentence about a 2026 bedroom
+chair. Standard library only, no network, deterministic: the
+sentence is a literal and every run writes the same bytes.
 """
 
 import os
 
 LINE = (
-    "This wireless internet router, a small box with green lights "
-    "blinking in a row, connected the household to distant computers "
-    "and was repaired, whatever the fault, by unplugging it, waiting "
-    "ten seconds, and plugging it in again."
+    "This bedroom chair, a padded seat in the corner, held shirts "
+    "and trousers that were neither clean nor dirty and was used "
+    "for sitting only when company was expected."
 )
 
 
